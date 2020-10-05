@@ -4,11 +4,9 @@
 Pascal Case
 - Component Directory
 - Components
+- Constants
 
 Camel Case
 - Variables
-
-Screaming Snake Case 
-- Constants
 
 
