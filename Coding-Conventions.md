@@ -7,6 +7,6 @@ Pascal Case
 Camel Case
 - Variables
 
-Constants
-- Screaming Snake Case 
+Screaming Snake Case 
+- Constants
 
