@@ -4,4 +4,4 @@ If you wish to make changes to the master branch, simplify fork the repository w
 
 It's recommended to create a different branch for every task you are assigned on your forked repository.
 Once you're satisfied with your changes commit and push to your local repository and send a pull request from the main repository.
-Provide a detailed description of what you changed and assign 2 reviewers to do a code review. Make sure, both of the reviewers approval your pull request before merging to master. Don't worry if there are any conflicts, we will sort of them when we are going to merge to master.
+Provide a detailed description of what you changed and assign 2 reviewers who have worked on a similar feature/codebase, if not just randomly assign 2 reviewers. Make sure, both of the reviewers approval your pull request before merging to master. Don't worry if there are any conflicts, we will sort of them when we are going to merge to master.
