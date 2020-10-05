@@ -6,7 +6,7 @@ If you wish to make changes to the master branch, simplify fork the repository w
 Once you're satisfied with your changes commit and push to your local repository and send a pull request from the main repository.
 Provide a detailed description of what you changed and assign 2 reviewers who have worked on a similar feature/codebase, if not just randomly assign 2 reviewers. Make sure, both of the reviewers approval your pull request before merging to master. Don't worry if there are any conflicts, we will sort of them when we are going to merge to master.
 
-## Not seeing recent updates to your fork repository?
+## Not seeing recent updates on your fork repository?
 - Switch to master branch if you are not `git checkout master`
 - Add the parent as a remote repository, `git remote add upstream https://github.com/cpp-css/frontEndFall2020.git`
 - Run `git fetch upstream`
