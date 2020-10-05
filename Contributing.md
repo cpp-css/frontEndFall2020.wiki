@@ -9,6 +9,6 @@ Provide a detailed description of what you changed and assign 2 reviewers who ha
 ## Not seeing recent updates to your fork repository?
 - Switch to master branch if you are not `git checkout master`
 - Add the parent as a remote repository, `git remote add upstream https://github.com/cpp-css/frontEndFall2020.git`
-- Issue `git fetch upstream`
-- Issue `git rebase upstream/master`
-- Issue `git push origin master`
+- Run `git fetch upstream`
+- Run `git rebase upstream/master`
+- Run `git push origin master`
