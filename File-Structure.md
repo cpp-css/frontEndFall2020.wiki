@@ -26,4 +26,12 @@ NewComponent
 |- NewComponent.styles.js
 </pre>
 
-The component has a particular naming convention, even though it not require to include `.component` or `.styles` it's good practice to ensure that the naming convention is explicit.
+The component has a particular naming convention, even though it not require to include `.component` or `.styles` it's good practice to ensure that the naming convention is explicit as possible.
+
+<pre>
+assets
+|- images
+|- css
+</pre>
+
+The assets directory contains global assets that would be reused throughout the application.
