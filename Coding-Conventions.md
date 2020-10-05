@@ -8,5 +8,5 @@ Pascal Case
 
 Camel Case
 - Variables
-
+- Everything Else.
 
