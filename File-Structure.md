@@ -7,6 +7,8 @@ root
        |- Box.component.js
        |- Box.styles.js
  |- screens
+    |- App
+       |- App.js
     |- Home
        |- Home.component.js
        |- Home.styles.js
@@ -16,7 +18,6 @@ root
  |- assets
     |- images
     |- css
- |- App.js
  |- index.js
 </pre>
 
