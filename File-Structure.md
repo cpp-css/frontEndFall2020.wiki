@@ -1,5 +1,7 @@
 <pre>
 root
+ |- context
+    |- UserContext.js
  |- components
     |- Box
        |- Box.component.js
