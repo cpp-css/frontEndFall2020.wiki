@@ -30,25 +30,41 @@ TextLabel
 They are still technically React components but are used similarly to a webpage. These components usually in-house components that are mentioned above.
 
 App
+* The root component of the application that contains the React Navigation's Stack.
+* No component should be initialized here, but new Stack screens for React Navigation.
 
 Clubs
-
-Contact
+* A vertical scroll that lists all the created organization.
+* Includes a search query by organizations.
 
 CreateEvent
+* A component that contains forms to create a new event.
+* Forms include Title, Organization, Theme, Perks, StartDate, EndDate, and Description.
 
 Events
+* A horizontal scroll that lists all the created organization.
+* Includes a search query by event's name and create event button for organization admins.
 
 Feed
+* A vertical scroll that lists all the created events.
+* Displays the client's Subscribed events.
 
 Home
+* The component that contains the sign and signup button.
+* The first screen that appears when the client opens the application.
 
 Login
+* Contains the form for the client to login in; Email, Password & Forget Password.
 
 Navigation
+* The navigation stack when the client is logged in.
+* This is a nested Navigation stack for Feed, Events, Clubs, and Profile.
 
 Profile
+* Contains a group of buttons that allow the client to edit their profile and display their information.
 
 SignUp
+* Contains the form for the client to sign in; Name, Email, and Password
 
 UserSettings
+* Contains form to allow the client to change their information.
