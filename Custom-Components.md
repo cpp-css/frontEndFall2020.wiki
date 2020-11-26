@@ -64,7 +64,7 @@ Profile
 * Contains a group of buttons that allow the client to edit their profile and display their information.
 
 SignUp
-* Contains the form for the client to sign in; Name, Email, and Password
+* Contains the forms for the client to sign in; Name, Email, and Password
 
 UserSettings
-* Contains form to allow the client to change their information.
+* Contains forms to allow the client to change their information.
