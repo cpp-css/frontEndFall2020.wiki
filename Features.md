@@ -4,6 +4,7 @@
 
 ## Events
 - All users are able to see published events through a horizontal scroll view.
+- Users are able to RVSP to an event and will be listed on their list.
 - Users with admin abilities to an organization can create events.
 - Chairman is only the ones allowed to cancel an event.
 
