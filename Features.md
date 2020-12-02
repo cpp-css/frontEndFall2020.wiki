@@ -8,5 +8,5 @@
 - Chairman is only the ones allowed to cancel an event.
 
 ## Organizations
-- ALl users are able to see organizations through a vertical scroll view.
+- All users are able to see organizations through a vertical scroll view.
 - Users can subscribe and unsubscribe to an organization.
